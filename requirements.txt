@@ -1,0 +1,6 @@
+Kivy==2.3.1
+numpy==2.5.5
+scipy==1.18.1
+sounddevice==0.5.6
+vosk==0.3.45
+plyer==2.1.0
