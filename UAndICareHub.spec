@@ -2,7 +2,7 @@
 from PyInstaller.utils.hooks import collect_submodules
 from PyInstaller.utils.hooks import collect_all
 
-datas = [('models', 'models'), ('u_and_icarehub_logo.jpg', '.')]
+datas = [('models', 'models'), ('u_and_icarehub_logo.jpg', '.'), ('uandicare.db', '.')]
 binaries = []
 hiddenimports = ['kivy.core.window.window_sdl2', 'kivy.core.text.text_sdl2', 'kivy.core.image.img_sdl2']
 hiddenimports += collect_submodules('kivy.core.text')
