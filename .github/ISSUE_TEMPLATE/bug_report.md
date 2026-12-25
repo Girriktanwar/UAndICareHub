@@ -1,16 +1,10 @@
-\---
-
+---
 name: Bug report
-
 about: Report a problem or unexpected behaviour in UAndICareHub
-
-title: "\[BUG] "
-
+title: "[BUG] "
 labels: bug
-
 assignees: ''
-
-\---
+---
 
 
 
