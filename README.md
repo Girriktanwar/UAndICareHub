@@ -9,7 +9,7 @@ Our goal is to make medicine information accessible without paid subscriptions o
 | Platform | Download |
 |---|---|
 | **Android** | [Download APK – v1.0.0](https://github.com/Girriktanwar/UAndICareHub/releases/tag/v1.0.0_Android) |
-| **Windows** | [Download Windows Release](https://github.com/Girriktanwar/UAndICareHub/releases) |
+| **Windows** | [Download Windows Release](https://github.com/Girriktanwar/UAndICareHub/releases/tag/v1.0.0) |
 
 ### Android Installation
 
