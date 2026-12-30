@@ -1,8 +1,29 @@
 # UAndICareHub
 
-A free, offline medicine-information application built with Python and Kivy.
+A free, open-source, offline medicine-information application built with Python and Kivy.
 
 Our goal is to make medicine information accessible without paid subscriptions or a constant internet connection.
+
+## Downloads
+
+| Platform | Download |
+|---|---|
+| **Android** | [Download APK – v1.0.0](https://github.com/Girriktanwar/UAndICareHub/releases/tag/v1.0.0_Android) |
+| **Windows** | [Download Windows Release](https://github.com/Girriktanwar/UAndICareHub/releases) |
+
+### Android Installation
+
+1. Download `UAndICareHub.apk` from the Android release.
+2. Open the downloaded APK on your Android device.
+3. Allow installation from your browser or file manager if prompted.
+4. Tap Install and wait for installation to finish.
+5. Open UAndICareHub.
+
+**Compatibility:** Android 7.0 or newer, ARM64 devices.
+
+### Windows Installation
+
+Download the Windows release from the [Releases page](https://github.com/Girriktanwar/UAndICareHub/releases) and follow its included instructions.
 
 ## Features
 
@@ -18,8 +39,8 @@ Our goal is to make medicine information accessible without paid subscriptions o
 
 ## Technology
 
-- Python 3.12
-- Kivy 2.3.1
+- Python
+- Kivy
 - SQLite
 - Vosk
 - NumPy
@@ -27,19 +48,24 @@ Our goal is to make medicine information accessible without paid subscriptions o
 - SoundDevice
 - Plyer
 
-## Installation
+## Running the Python Version
 
 Install Python 3.12 and clone this repository:
 
 ```bash
 git clone https://github.com/Girriktanwar/UAndICareHub.git
 cd UAndICareHub
+```
+
+Create a virtual environment:
+
+```bash
 python -m venv .venv
 ```
 
-Activate the environment on Windows CMD:
+Activate it on Windows CMD:
 
-```cmd
+```bat
 .venv\Scripts\activate.bat
 ```
 
@@ -71,7 +97,7 @@ pyinstaller --clean UAndICareHub.spec
 
 The distributable application will be created inside `dist/UAndICareHub`.
 
-## Reminder limitations
+## Reminder Limitations
 
 Reminders are saved locally. The current scheduler checks reminders while the application is running.
 
@@ -111,3 +137,7 @@ The original UAndICareHub application code is licensed under GNU GPL-3.0.
 See [LICENSE](LICENSE).
 
 Third-party components retain their respective licences.
+
+---
+
+**Made to make offline medicine information more accessible.**
